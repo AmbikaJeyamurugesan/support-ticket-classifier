@@ -1,0 +1,12 @@
+text,label
+Payment failed,Billing
+Refund not received,Billing
+Invoice incorrect,Billing
+Unable to login,Account
+Password reset issue,Account
+Account locked,Account
+App crashes,Technical
+Page not loading,Technical
+Slow performance,Technical
+How to use app,General
+Need help,General
